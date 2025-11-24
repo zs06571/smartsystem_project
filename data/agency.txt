@@ -1,0 +1,6 @@
+"agency_id","agency_name","agency_url","agency_timezone","agency_email","agency_branding_url"
+"6705","Tilausliikenne Lampinen Oy","https://www.lampinenbuses.fi/","Europe/Helsinki","",""
+"6741","Koiviston Auto Lahti Oy","http://www.koivistonauto.fi/","Europe/Helsinki","",""
+"6758","Lehtimäen Liikenne Oy","http://www.lehtimakigroup.fi/","Europe/Helsinki","",""
+"6957","Vekka Group Oy","https://www.vekkagroup.fi/","Europe/Helsinki","",""
+"75918","Tilausliikenne Kuisma Ky","https://www.heinola.fi/palvelubussi-kulkunen","Europe/Helsinki","",""

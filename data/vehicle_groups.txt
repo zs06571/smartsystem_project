@@ -1,0 +1,3 @@
+"name","code","vehicle_type","power_type","accessible","capacity","chassis"
+"K2 MA-LA","","3","","","",""
+"K2 SU","","3","","","",""

@@ -1,0 +1,7 @@
+"fare_id","price","currency_type","payment_method","transfers","transfer_duration","agency_id"
+"AB","3.8","EUR","0","","4200",""
+"ABC","6.7","EUR","0","","7200",""
+"ABCD","7.7","EUR","0","","7200",""
+"BC","3.8","EUR","0","","4200",""
+"BCD","6.7","EUR","0","","7200",""
+"CD","3.8","EUR","0","","4200",""

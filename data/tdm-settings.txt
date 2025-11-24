@@ -1,0 +1,1 @@
+"extended_contract_index_multiplier"
