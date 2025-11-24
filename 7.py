@@ -30,7 +30,7 @@ except Exception:
 
 # ------------------------------ CONFIG ------------------------------
 GTFS_DIR = r"/Users/zhaoshuo/Downloads/学习文件/smartSystem/project/data"  # folder containing GTFS txt files
-OPENWEATHER_API_KEY = "99530154f2272c78511392246fc797f3"  # optional — if empty, weather features degrade gracefully
+OPENWEATHER_API_KEY = ""  # optional — if empty, weather features degrade gracefully
 
 # LUT University Lahti campus coordinates (you provided)
 LUT_LAT = 61.00625278532741
